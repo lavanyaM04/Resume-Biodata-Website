@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanya | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Lavanya M</h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY WEBSITE</p>
+            <h1>Hello, I'm <span>Lavanya M</span></h1>
+            <h3>Computer Science Engineering Student</h3>
+            <p>
+                I am passionate about technology, programming
+                and cybersecurity. I enjoy learning new skills
+                and developing creative solutions.
+            </p>
+
+            <a href="resume.html" class="btn">View My Resume</a>
+            <a href="biodata.html" class="btn outline">My Bio-data</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Lavanya M | Personal Portfolio Website</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function(){
+    $("nav a").hover(
+        function(){ $(this).css("color", "#8c9eff"); },
+        function(){ $(this).css("color", "white"); }
+    );
+});
+</script>
+</body>
+</html>
